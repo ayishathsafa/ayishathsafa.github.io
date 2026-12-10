@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayishath Safa | AI &amp; Data Science Graduate</title>
+<meta name="description" content="Portfolio of Ayishath Safa, AI and Data Science graduate: AI DeepForge multi-modal detector, phishing classifier, Power BI sales dashboard, EV battery data work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#10283a; --muted:#4d6275; --paper:#f6f8fa; --line:#d3dde6; --accent:#0b6e8a; --tint:#e3eff4;
+  --font:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--ink:#e6eef4; --muted:#9db1c1; --paper:#0e1a24; --line:#243746; --accent:#5cc3de; --tint:#14293a;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.6}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+.wrap{max-width:880px;margin:0 auto;padding:0 24px}
+header{padding:28px 0 0}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline;justify-content:space-between}
+nav strong{font-weight:800;font-size:18px}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 20px;margin:0;padding:0;list-style:none;font-size:15px}
+.hero{padding:56px 24px 52px}
+.intro{display:grid;grid-template-columns:1fr 150px;gap:40px;align-items:center}
+.role{font-size:20px;font-weight:500;color:var(--accent);margin:0 0 16px}
+.photo{width:150px;height:auto;border-radius:6px;border:1px solid var(--line);display:block}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+.btn{display:inline-block;padding:10px 20px;border-radius:6px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:500;font-size:15px;border:1px solid var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn:hover{border-color:var(--accent)}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.08;font-weight:700;letter-spacing:-.02em;margin:0 0 6px}
+.lede{font-size:18px;color:var(--muted);max-width:34em;margin:0 0 26px}
+.mods{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.mods div{padding:18px 16px 18px 0}
+.mods div+div{padding-left:16px;border-left:1px solid var(--line)}
+.mods b{display:block;font-size:clamp(24px,4vw,34px);line-height:1.1;font-weight:700;letter-spacing:-.02em}
+.mods span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.mods em{font-style:normal;font-size:13px;color:var(--accent);font-weight:500}
+.note{font-size:14px;color:var(--muted);margin:10px 0 0}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font-size:26px;line-height:1.2;margin:0 0 28px;font-weight:700;letter-spacing:-.01em}
+.proj{display:grid;grid-template-columns:200px 1fr;gap:6px 36px;padding:26px 0;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.proj h3{margin:0;font-size:19px;line-height:1.3;font-weight:700}
+.proj .meta{color:var(--muted);font-size:14px;margin-top:6px}
+.proj p{margin:0 0 10px;max-width:34em}
+.proj ul{margin:0 0 10px;padding-left:19px;max-width:36em}
+.proj li{margin:0 0 6px}
+.stack{font-size:14px;color:var(--muted)}
+.stack b{color:var(--ink);font-weight:500}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+dl{margin:0}dt{font-weight:700;margin-top:14px}dt:first-child{margin-top:0}dd{margin:2px 0 0;color:var(--muted)}
+.xp{margin:0 0 22px}.xp h3{margin:0;font-size:18px;font-weight:700}.xp p{margin:2px 0 0;color:var(--muted);max-width:34em}
+.contact{background:var(--tint);border-top:0;padding:44px 0}
+.contact h2{margin-bottom:12px}
+.contact ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 28px}
+footer{padding:26px 0 40px;font-size:14px;color:var(--muted)}
+@media (max-width:680px){
+  .hero{padding:36px 24px 32px}
+  .intro{grid-template-columns:1fr;gap:24px}
+  .photo{width:120px;order:-1}
+  .mods{grid-template-columns:1fr 1fr}
+  .mods div:nth-child(3){padding-left:0;border-left:0}
+  .mods div:nth-child(n+3){border-top:1px solid var(--line)}
+  .proj{grid-template-columns:1fr}
+  .two{grid-template-columns:1fr;gap:28px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Primary">
+      <strong>Ayishath Safa</strong>
+      <ul>
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div class="intro">
+      <div>
+        <h1>Ayishath Safa</h1>
+        <p class="role">AI &amp; Data Science graduate</p>
+        <p class="lede">I build and evaluate machine learning systems across text, image, audio and video. I co-built AI DeepForge, a project funded by KSCST’s Student Project Programme, and I’m seeking an entry-level AI/ML role.</p>
+        <p class="actions">
+          <a class="btn" href="Ayishath_Safa_CV.pdf">Download CV</a>
+          <a class="btn ghost" href="https://github.com/ayishathsafa">GitHub</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/ayishath-safa-b25a722b5">LinkedIn</a>
+        </p>
+      </div>
+      <img class="photo" alt="Portrait of Ayishath Safa" width="150" height="177" src="data:image/jpeg;base64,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">
+    </div>
+  </div>
+
+  <section id="featured"><div class="wrap">
+    <h2>Featured: AI DeepForge training data</h2>
+    <div class="mods" role="list">
+      <div role="listitem"><b>23,382</b><span>images<br><em>CNN</em></span></div>
+      <div role="listitem"><b>4,500</b><span>audio clips<br><em>MFCC features</em></span></div>
+      <div role="listitem"><b>457</b><span>videos<br><em>CNN + hash model</em></span></div>
+      <div role="listitem"><b>Text</b><span>written content<br><em>TF-IDF classifier</em></span></div>
+    </div>
+    <p class="note">Each set is split between real and AI-generated samples.</p>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <h2>Projects</h2>
+
+    <article class="proj">
+      <div><h3>AI DeepForge</h3><div class="meta">Team of four<br>KSCST Student Project Programme 2025–26, funded</div></div>
+      <div>
+        <p>A Flask web app that takes an upload of text, an image, audio or video and returns a real or AI-generated verdict with a confidence score.</p>
+        <ul>
+          <li>Image: CNN. Audio: MFCC and spectral features. Video: key frames through a hybrid CNN and hash model. Text: TF-IDF features and a trained classifier.</li>
+          <li>Includes an in-app training page, so each detector can be retrained on new data.</li>
+        </ul>
+        <div class="stack"><b>Stack</b> Python, TensorFlow/Keras, Scikit-learn, OpenCV, Librosa, Flask</div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div><h3>Phishing email classifier</h3><div class="meta">Dataset: CEAS_08</div></div>
+      <div>
+        <p>A Random Forest model that sorts emails into phishing or legitimate, using cleaned text, TF-IDF features and features taken from the URLs inside each email.</p>
+        <div class="stack"><b>Stack</b> Python, Pandas, Scikit-learn</div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div><h3>Sales performance dashboard</h3><div class="meta">Power BI, built at Novigo Solutions</div></div>
+      <div>
+        <p>A multi-page dashboard over seven cleaned tables: transactions, products, stores, customers, salespeople, targets and dates.</p>
+        <ul>
+          <li>DAX measures for total sales, sales year to date, previous month, month-on-month growth and product rank.</li>
+          <li>Trend, product and store visuals with date and product slicers, plus decomposition tree and key influencers views.</li>
+        </ul>
+        <div class="stack"><b>Stack</b> Power BI, DAX, Power Query</div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div><h3>EV battery data preparation</h3><div class="meta">Internship, VisionAstraa EV Academy</div></div>
+      <div>
+        <p>Cleaned and checked a real-world EV battery dataset for modelling. Found missing and inconsistent readings and filled the gaps with KNN imputation.</p>
+        <div class="stack"><b>Stack</b> Python, Pandas, Scikit-learn</div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div><h3>Intrusion detection analysis</h3><div class="meta">Dataset: CICIDS2017</div></div>
+      <div>
+        <p>Exploratory analysis of network traffic to see how DDoS attacks differ from normal traffic, and which features relate to each other.</p>
+        <div class="stack"><b>Stack</b> Python, Pandas, Matplotlib, Seaborn</div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div><h3>Arduino prototypes</h3></div>
+      <div>
+        <p>A smart blind stick that detects obstacles and monitors the environment, and an Arduino Uno home alarm with sensors and alerts.</p>
+      </div>
+    </article>
+  </div></section>
+
+  <section id="experience"><div class="wrap">
+    <h2>Experience and education</h2>
+    <div class="xp"><h3>Power BI &amp; Data Analytics Intern, Novigo Solutions</h3><p>Mangalore, India. August 2026 to present.</p></div>
+    <div class="xp"><h3>AI/ML for Electric Vehicle Intern, VisionAstraa EV Academy</h3><p>Bangalore, India. February to May 2026.</p></div>
+    <div class="xp"><h3>B.E. Artificial Intelligence and Data Science</h3><p>Bearys Institute of Technology, Mangaluru, India. 2022 to 2026. CGPA 8.5/10.</p></div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <h2>Skills</h2>
+    <div class="two">
+      <dl>
+        <dt>Programming</dt><dd>Python, SQL, C</dd>
+        <dt>AI and ML</dt><dd>Machine learning, deep learning (CNN), NLP, KNN, Random Forest, data preprocessing, EDA</dd>
+        <dt>Libraries</dt><dd>TensorFlow/Keras, Scikit-learn, OpenCV, Librosa, Flask, Pandas</dd>
+      </dl>
+      <dl>
+        <dt>Data and visualization</dt><dd>Power BI, DAX, Power Query, Excel, Matplotlib, Seaborn</dd>
+        <dt>Certifications</dt><dd>Deloitte Australia Data Analytics and BCG GenAI job simulations (Forage), SQL Analytics and BI on Databricks, Innovation and Design Thinking</dd>
+        <dt>Languages</dt><dd>English, Hindi, Kannada, Malayalam</dd>
+      </dl>
+    </div>
+  </div></section>
+
+  <section id="contact" class="contact"><div class="wrap">
+    <h2>Get in touch</h2>
+    <p style="margin:0 0 14px;color:var(--muted)">Based in Dubai, U.A.E. (residence visa). Open to entry-level AI/ML and data roles.</p>
+    <ul>
+      <li><a href="mailto:ayishathsafa7272@gmail.com">ayishathsafa7272@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/ayishath-safa-b25a722b5">LinkedIn</a></li>
+      <li><a href="https://github.com/ayishathsafa">GitHub</a></li>
+    </ul>
+  </div></section>
+</main>
+
+<footer><div class="wrap">This portfolio page was built with Claude.</div></footer>
+</body>
+</html>
